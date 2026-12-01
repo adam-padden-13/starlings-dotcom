@@ -30,7 +30,7 @@ const ShowsSection = ({ shows, toggleShows }: ShowsSectionProps) => {
           alt="Starlings show poster. Show details: Friday, November 13th at Orchid Theatre in Ferndale, MI. WSG/ Masha Marjieh band & Pia the band"
           className="max-w-90 self-center border p-2"
         /> */}
-        <Button
+        {/* <Button
           size="lg"
           onClick={() => {
             window.open(
@@ -40,7 +40,7 @@ const ShowsSection = ({ shows, toggleShows }: ShowsSectionProps) => {
           }}
         >
           GET TICKETS
-        </Button>
+        </Button> */}
       </section>
       <ToggleGroup className="self-start" type="single" defaultValue="upcoming">
         <ToggleGroupItem
