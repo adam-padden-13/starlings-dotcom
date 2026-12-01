@@ -23,3 +23,10 @@ export const TRY_TO_ACOUSTIC = {
   bandcamp:
     "https://starlings-detroit.bandcamp.com/track/try-to-have-a-good-time-acoustic",
 }
+
+export const YACHT = {
+  spotify:
+    "https://open.spotify.com/track/5IufSG60YTJhESzb6NrSKQ?si=2b22f079b40a4c3c",
+  appleMusic: "https://music.apple.com/us/album/yacht/6830521174?i=6830521175",
+  bandcamp: "https://starlings-detroit.bandcamp.com/track/yacht",
+}

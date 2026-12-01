@@ -10,6 +10,7 @@ import { RiAppleLine, RiSpotifyLine } from "@remixicon/react"
 import { useNavigate } from "react-router"
 import ARTWORK from "@/assets/STARLINGS_YACHT_1x1.png"
 import bandcampLogo from "@/assets/bandcamp.svg"
+import { YACHT } from "@/app/constants/urls"
 
 const QRScanModal_NewMusic = () => {
   const [open, setOpen] = useState(true)
@@ -37,22 +38,13 @@ const QRScanModal_NewMusic = () => {
         <DialogFooter>
           <section className="flex w-full flex-col gap-4">
             <section className="flex flex-row justify-center gap-2">
-              <a
-                target="_blank"
-                href="https://open.spotify.com/track/5IufSG60YTJhESzb6NrSKQ?si=2b22f079b40a4c3c"
-              >
+              <a target="_blank" href={YACHT.spotify}>
                 <RiSpotifyLine size={30} />
               </a>
-              <a
-                target="_blank"
-                href="https://music.apple.com/us/album/yacht/6830521174?i=6830521175"
-              >
+              <a target="_blank" href={YACHT.appleMusic}>
                 <RiAppleLine size={30} />
               </a>
-              <a
-                target="_blank"
-                href="https://starlings-detroit.bandcamp.com/track/yacht"
-              >
+              <a target="_blank" href={YACHT.bandcamp}>
                 <img src={bandcampLogo} alt="Bandcamp" className="w-7" />
               </a>
             </section>
