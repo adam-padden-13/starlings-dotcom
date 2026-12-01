@@ -21,7 +21,7 @@ const MusicCarousel = () => {
   return (
     <Carousel className="w-full shadow-md sm:hidden dark:shadow-sm dark:shadow-gray-400">
       <CarouselContent>
-        <CarouselItem className="relative flex justify-center">
+        <CarouselItem>
           <Card>
             <img
               src={tryHardTownArtwork}

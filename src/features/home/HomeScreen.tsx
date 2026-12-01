@@ -17,7 +17,7 @@ import PhotoCredit from "@/app/components/PhotoCredit"
 import type { Show } from "@/app/types/Show"
 import { fetchShows } from "@/service/ShowService"
 import { isFutureDate, sortShows } from "@/lib/utils"
-import QRScanModal_UpcomingShow from "./components/qr-scan/QRScanModal_UpcomingShow"
+import QRScanModal_NewMusic from "./components/qr-scan/QRScanModal_NewMusic"
 interface HomeScreenProps {
   isQRPath: boolean
 }
@@ -54,7 +54,7 @@ const HomeScreen = ({ isQRPath }: HomeScreenProps) => {
 
   return (
     <section className="flex flex-col items-center justify-center gap-6">
-      {isQRPath && <QRScanModal_UpcomingShow />}
+      {isQRPath && <QRScanModal_NewMusic />}
       <div className="relative md:hidden">
         <img
           src={MOBILE_HERO}
