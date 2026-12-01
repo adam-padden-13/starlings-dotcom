@@ -25,6 +25,7 @@ const ShowItem = ({ show }: { show: Show }) => {
         </ItemTitle>
         <ItemDescription>{show.location}</ItemDescription>
         <ItemDescription>{show.venue}</ItemDescription>
+        {show.info && <ItemDescription>{show.info}</ItemDescription>}
       </ItemContent>
       <ItemActions>
         {isFutureDate(showDate) &&

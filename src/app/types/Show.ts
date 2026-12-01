@@ -5,4 +5,5 @@ export interface Show {
   ticketLink?: string
   setList?: string[]
   audioRecordingLink?: string
+  info?: string
 }
